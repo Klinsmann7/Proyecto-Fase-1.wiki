@@ -1,0 +1,55 @@
+# Palabras Claves en Hasklyns
+Definición:
+Las palabras clave en Hasklyns son identificadores reservados que tienen significados especiales definidos por el lenguaje. Estas palabras se utilizan para realizar operaciones específicas, controlar el flujo del programa, y definir estructuras de datos, entre otros.
+
+***
+### Sintaxis:
+Las palabras clave en Hasklyns se utilizan como parte de la sintaxis para estructurar el código de manera clara y lógica, siguiendo un formato inspirado en elementos y personajes de videojuegos.
+***
+
+### Cómo se usa:
+Cada palabra clave controla una parte específica de la lógica del programa. Por ejemplo, para iniciar un bucle, para evaluar condiciones, o para definir bloques de código.
+### Ejemplos en Python y Hasklyns:
+Python:
+if condition:
+    # do something
+else:
+    # do something else
+Hasklyns:
+Mario Bros para bucles (for):
+mario (inicio; condición; incremento) {
+    # acciones a repetir
+}
+Dragon Ball Z para condiciones (if):
+goku (condición) {
+    # acciones si la condición es verdadera
+} vegeta {
+    # acciones si la condición es falsa
+}
+Ejemplo Detallado con Uso de Palabras Claves en Hasklyns:
+Palabra Clave: mario y goku
+•	Inspirado por: Mario Bros y Dragon Ball Z.
+•	Definición: mario se usa para iniciar bucles que repiten acciones un número definido de veces. goku se usa para ejecutar un bloque de código si se cumple una condición específica.
+Sintaxis:
+mario (int i = 0; i < 10; i++) {
+    # acciones a repetir
+}
+goku (power > 9000) {
+    # acciones si la condición es verdadera
+}
+
+Cómo usarlo: 
+mario se utiliza para ciclos determinados por un contador, típicamente para iterar sobre colecciones o repetir acciones. goku se utiliza para tomar decisiones en el código basadas en condiciones lógicas o comparaciones.
+
+### Ejemplo en Python:
+for i in range(10):
+    print(i)
+if power > 9000:
+    print("It's over 9000!")
+### Ejemplo en Hasklyns:
+mario (int i = 0; i < 10; i++) {
+     kamehameha(i);
+ }
+ goku (power > 9000) {
+     kamehameha("It's over 9000!");
+ }
