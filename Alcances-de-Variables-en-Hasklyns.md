@@ -13,7 +13,7 @@ Sintaxis y Uso:
 •	Sintaxis:
 global <tipo> <nombre_variable> = <valor_inicial>;
 •	Uso: Declaradas fuera de cualquier función o bloque, accesibles desde cualquier parte del programa.
-Ejemplos en Python y Hasklyns:
+### Ejemplos en Python y Hasklyns:
 
 Python (Variables Locales y Globales):
 global_var = "Available everywhere"
@@ -25,7 +25,7 @@ def function():
 
 function()
 print(global_var)
-# print(local_var) # This would raise an error because local_var is not accessible here.
+print(local_var) # This would raise an error because local_var is not accessible here.
 Hasklyns (Usando el universo de Warcraft y Grand Theft Auto IV):
 global reliquia mundo = "Azeroth"; // 'reliquia' para una variable global del tipo string
 
