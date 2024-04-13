@@ -8,9 +8,9 @@ El <tipo> es una palabra clave específica del videojuego que indica el tipo de 
 ### Cómo se usa:
 Las variables en Hasklyns se utilizan para almacenar datos que pueden cambiar durante la ejecución del programa. La elección de palabras clave para los tipos de datos está diseñada para resonar con los usuarios que son fans de videojuegos, asociando tipos comunes de datos con elementos específicos de juegos.
 ### Declaración de variables usando Python
-health = 100
-player_name = "Link"
-ammo_count = 30
+`health = 100`
+`player_name = "Link"`
+`ammo_count = 30`
 
 ### Ejemplos en Hasklyns
 // Declaración de variables usando Hasklyns
